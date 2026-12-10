@@ -100,7 +100,7 @@ Currently focused on growing as a **software developer** while exploring new too
 <table>
 <tr>
 
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <div align="center">
 
@@ -112,7 +112,7 @@ An e-wallet project focused on building a practical digital wallet experience wi
 
 **Technologies**
 
-TypeScript Web App
+`TypeScript` `Web App`
 
 <div align="center">
 
@@ -124,7 +124,7 @@ TypeScript Web App
 
 </td>
 
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <div align="center">
 
@@ -136,7 +136,7 @@ A campus automation system for managing student placements, faculty coordination
 
 **Technologies**
 
-HTML Web System Design
+`HTML` `Web` `System Design`
 
 <div align="center">
 
@@ -148,11 +148,7 @@ HTML Web System Design
 
 </td>
 
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <div align="center">
 
@@ -164,7 +160,7 @@ A shell-based project that explores automation and scripting on Linux systems.
 
 **Technologies**
 
-Shell Linux Automation
+`Shell` `Linux` `Automation`
 
 <div align="center">
 
@@ -174,9 +170,6 @@ Shell Linux Automation
 
 </div>
 
-</td>
-
-<td width="50%" valign="top">
 </td>
 
 </tr>
@@ -232,16 +225,79 @@ Shell Linux Automation
 
 <table>
 <tr>
-<td>
 
-<img src="./profile/stats.svg" height="170" alt="GitHub stats" />
+<td width="33%" valign="top">
+
+<div align="center">
+
+### MA7FAZTY E-WALLET
+
+</div>
+
+An e-wallet project focused on building a practical digital wallet experience with clean, organized code.
+
+**Technologies**
+
+`TypeScript` `Web App`
+
+<div align="center">
+
+<a href="https://github.com/moaazhany8/ma7fazty-e-wallet">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</div>
 
 </td>
-<td>
 
-<img src="./profile/top-langs.svg" height="170" alt="Top languages" />
+<td width="33%" valign="top">
+
+<div align="center">
+
+### CAMPUS AUTOMATION SYSTEM
+
+</div>
+
+A campus automation system for managing student placements, faculty coordination, and company recruitment in one platform.
+
+**Technologies**
+
+`HTML` `Web` `System Design`
+
+<div align="center">
+
+<a href="https://github.com/moaazhany8/Campus-Automation-System">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</div>
 
 </td>
+
+<td width="33%" valign="top">
+
+<div align="center">
+
+### SYSPET
+
+</div>
+
+A shell-based project that explores automation and scripting on Linux systems.
+
+**Technologies**
+
+`Shell` `Linux` `Automation`
+
+<div align="center">
+
+<a href="https://github.com/moaazhany8/syspet">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</div>
+
+</td>
+
 </tr>
 </table>
 
