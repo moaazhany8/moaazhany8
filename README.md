@@ -104,19 +104,19 @@ Currently focused on growing as a **software developer** while exploring new too
 
 <div align="center">
 
-### FROM ZERO TO HERO
+### MA7FAZTY E-WALLET
 
 </div>
 
-A 100-day coding journey focused on consistency, practice, and building real skills step by step.
+An e-wallet project focused on building a practical digital wallet experience with clean, organized code.
 
 **Technologies**
 
-`Python` `Practice` `Learning`
+TypeScript Web App
 
 <div align="center">
 
-<a href="https://github.com/moaazhany8/from-zero-to-hero-100-days">
+<a href="https://github.com/moaazhany8/ma7fazty-e-wallet">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
@@ -127,19 +127,20 @@ A 100-day coding journey focused on consistency, practice, and building real ski
 <td width="50%" valign="top">
 
 <div align="center">
-### MA7FAZTY E-WALLET
+
+### CAMPUS AUTOMATION SYSTEM
 
 </div>
 
-An e-wallet project focused on building a practical digital wallet experience with clean, organized code.
+A campus automation system for managing student placements, faculty coordination, and company recruitment in one platform.
 
 **Technologies**
 
-`TypeScript` `Web App`
+HTML Web System Design
 
 <div align="center">
 
-<a href="https://github.com/moaazhany8/ma7fazty-e-wallet">
+<a href="https://github.com/moaazhany8/Campus-Automation-System">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
@@ -155,30 +156,6 @@ An e-wallet project focused on building a practical digital wallet experience wi
 
 <div align="center">
 
-### CAMPUS AUTOMATION SYSTEM
-
-</div>
-
-A campus automation system for managing student placements, faculty coordination, and company recruitment in one platform.
-
-**Technologies**
-
-`HTML` `Web` `System Design`
-
-<div align="center">
-
-<a href="https://github.com/moaazhany8/Campus-Automation-System">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</div>
-
-</td>
-
-<td width="50%" valign="top">
-
-<div align="center">
-
 ### SYSPET
 
 </div>
@@ -187,7 +164,7 @@ A shell-based project that explores automation and scripting on Linux systems.
 
 **Technologies**
 
-`Shell` `Linux` `Automation`
+Shell Linux Automation
 
 <div align="center">
 
@@ -197,6 +174,9 @@ A shell-based project that explores automation and scripting on Linux systems.
 
 </div>
 
+</td>
+
+<td width="50%" valign="top">
 </td>
 
 </tr>
