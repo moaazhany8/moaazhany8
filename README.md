@@ -238,15 +238,11 @@ A shell-based project that explores automation and scripting on Linux systems.
 
 <div align="center">
 
-## CONTRIBUTION SNAKE
+## CONTRIBUTION LAB
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moaazhany8/moaazhany8/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/moaazhany8/moaazhany8/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/moaazhany8/moaazhany8/output/github-contribution-grid-snake-dark.svg" />
-</picture>
+<img src="https://raw.githubusercontent.com/moaazhany8/moaazhany8/output/git-invader-multi-dark.svg" width="900"/>
 
 </div>
 
@@ -254,16 +250,28 @@ A shell-based project that explores automation and scripting on Linux systems.
 
 <div align="center">
 
-## GITHUB STATS
+## GITHUB ACTIVITY
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=moaazhany8&show_icons=true&hide_border=true&bg_color=000000&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9&ring_color=00E5FF" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moaazhany8&layout=compact&hide_border=true&bg_color=000000&title_color=00E5FF&text_color=C9D1D9" height="170" />
+<table>
+<tr>
+<td>
 
-<br><br>
+<img src="./profile/stats.svg" height="170" alt="GitHub stats" />
 
-<img src="https://streak-stats.demolab.com?user=moaazhany8&hide_border=true&background=000000&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" height="170" />
+</td>
+<td>
+
+<img src="./profile/top-langs.svg" height="170" alt="Top languages" />
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=moaazhany8&hide_border=true&background=000000&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" height="170" alt="GitHub streak" />
 
 </div>
 
