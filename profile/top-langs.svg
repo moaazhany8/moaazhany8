@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="170" viewBox="0 0 495 170">
+<rect x="1" y="1" width="493" height="168" rx="12" fill="#0d1117" stroke="#1f3a44"/>
+<text x="28" y="38" fill="#00e5ff" font-size="17" font-weight="700">Top Languages (by repository)</text>
+<text x="28" y="78" fill="#c9d1d9" font-size="13">TypeScript</text><text x="467" y="78" text-anchor="end" fill="#00e5ff" font-size="13" font-weight="600">40.0%</text><text x="28" y="103" fill="#c9d1d9" font-size="13">HTML</text><text x="467" y="103" text-anchor="end" fill="#00e5ff" font-size="13" font-weight="600">20.0%</text><text x="28" y="128" fill="#c9d1d9" font-size="13">Python</text><text x="467" y="128" text-anchor="end" fill="#00e5ff" font-size="13" font-weight="600">20.0%</text><text x="28" y="153" fill="#c9d1d9" font-size="13">Shell</text><text x="467" y="153" text-anchor="end" fill="#00e5ff" font-size="13" font-weight="600">20.0%</text>
+</svg>
