@@ -1,7 +1,4 @@
-<div align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" width="1000"/>
-<br><br>
+﻿<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=34&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=900&height=70&lines=HI%2C+I'M+MOAAZ+HANY;WELCOME+TO+MY+DEV+SPACE" />
 
@@ -111,7 +108,7 @@ Currently focused on growing as a **software developer** while exploring new too
 
 </div>
 
-Source code for the Maramrate website — a real-world web project built with a modern TypeScript stack.
+Source code for the Maramrate website â€” a real-world web project built with a modern TypeScript stack.
 
 **Technologies**
 
@@ -300,3 +297,4 @@ A shell-based project that explores automation and scripting on Linux systems.
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00E5FF&height=100&section=footer"/>
 
 </div>
+
