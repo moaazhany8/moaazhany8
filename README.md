@@ -225,85 +225,20 @@ A shell-based project that explores automation and scripting on Linux systems.
 
 <table>
 <tr>
+<td>
 
-<td width="33%" valign="top">
-
-<div align="center">
-
-### MA7FAZTY E-WALLET
-
-</div>
-
-An e-wallet project focused on building a practical digital wallet experience with clean, organized code.
-
-**Technologies**
-
-`TypeScript` `Web App`
-
-<div align="center">
-
-<a href="https://github.com/moaazhany8/ma7fazty-e-wallet">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</div>
+<img src="./profile/stats.svg?v=2" width="500"/>
 
 </td>
+<td>
 
-<td width="33%" valign="top">
-
-<div align="center">
-
-### CAMPUS AUTOMATION SYSTEM
-
-</div>
-
-A campus automation system for managing student placements, faculty coordination, and company recruitment in one platform.
-
-**Technologies**
-
-`HTML` `Web` `System Design`
-
-<div align="center">
-
-<a href="https://github.com/moaazhany8/Campus-Automation-System">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</div>
+<img src="./profile/top-langs.svg" width="400"/>
 
 </td>
-
-<td width="33%" valign="top">
-
-<div align="center">
-
-### SYSPET
-
-</div>
-
-A shell-based project that explores automation and scripting on Linux systems.
-
-**Technologies**
-
-`Shell` `Linux` `Automation`
-
-<div align="center">
-
-<a href="https://github.com/moaazhany8/syspet">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</div>
-
-</td>
-
 </tr>
 </table>
 
 <br>
-
-<img src="https://streak-stats.demolab.com?user=moaazhany8&hide_border=true&background=000000&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" height="170" alt="GitHub streak" />
 
 </div>
 
