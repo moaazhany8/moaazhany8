@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=34&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=900&height=70&lines=HI%2C+I'M+MOAAZ+HANY;WELCOME+TO+MY+DEV+SPACE" />
 
@@ -104,19 +104,19 @@ Currently focused on growing as a **software developer** while exploring new too
 
 <div align="center">
 
-### MARAMRATE SITE
+### FROM ZERO TO HERO
 
 </div>
 
-Source code for the Maramrate website â€” a real-world web project built with a modern TypeScript stack.
+A 100-day coding journey focused on consistency, practice, and building real skills step by step.
 
 **Technologies**
 
-`TypeScript` `Web` `Frontend`
+`Python` `Practice` `Learning`
 
 <div align="center">
 
-<a href="https://github.com/moaazhany8/maramrate-site">
+<a href="https://github.com/moaazhany8/from-zero-to-hero-100-days">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
@@ -127,7 +127,6 @@ Source code for the Maramrate website â€” a real-world web project built wi
 <td width="50%" valign="top">
 
 <div align="center">
-
 ### MA7FAZTY E-WALLET
 
 </div>
